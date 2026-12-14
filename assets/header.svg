@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Swarup Lamichhane, Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .name { font-size: 54px; font-weight: 700; fill: #ffffff; opacity: 0; animation: fadeUp 1s ease-out 0.2s forwards; }
+    .role { font-size: 22px; font-weight: 600; letter-spacing: 6px; fill: #38bdf8; opacity: 0; animation: fadeUp 1s ease-out 0.6s forwards; }
+    .sub  { font-size: 16px; fill: #cbd5e1; opacity: 0; animation: fadeUp 1s ease-out 1s forwards; }
+    .line { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 1.2s ease-out 0.9s forwards; }
+    .wave1 { animation: drift 9s ease-in-out infinite alternate; }
+    .wave2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes drift { from { transform: translateX(-45px); } to { transform: translateX(45px); } }
+  </style>
+
+  <rect width="1000" height="240" fill="url(#bg)"/>
+
+  <path class="wave2" fill="#38bdf8" fill-opacity="0.10"
+        d="M-100 175 C 0 145, 100 205, 200 175 S 400 145, 500 175 S 700 205, 800 175 S 1000 145, 1100 175 L1100 240 L-100 240 Z"/>
+  <path class="wave1" fill="#818cf8" fill-opacity="0.14"
+        d="M-100 200 C 0 170, 100 230, 200 200 S 400 170, 500 200 S 700 230, 800 200 S 1000 170, 1100 200 L1100 240 L-100 240 Z"/>
+
+  <text class="name" x="500" y="100">Swarup Lamichhane</text>
+  <text class="role" x="500" y="138">SOFTWARE ENGINEER</text>
+  <line class="line" x1="340" y1="156" x2="660" y2="156" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
+  <text class="sub" x="500" y="186">3+ Years of Experience  ·  Full-Stack Development  ·  Machine Learning</text>
+</svg>
