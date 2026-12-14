@@ -27,8 +27,6 @@
 
 I'm a **full-stack software engineer** with 3 years of experience shipping production systems for **EdTech platforms used by thousands of students across Asia**. I build across the stack: component-based React/TypeScript frontends, Node.js backends, REST/gRPC APIs and AWS infrastructure. I've also shipped production **AI/LLM features** (RAG pipelines, LangChain, prompt engineering).
 
-- 💼 **Mid-Level Software Engineer** at Innovate Tech Pvt. Ltd.
-- 🤖 Building AI-powered features for **Kung Fu Quiz (KFQ)**, serving 20,000+ teachers and students
 - ⚡ Comfortable with AI-assisted development: GitHub Copilot, Claude Code, Antigravity
 - 📍 Based in Kathmandu, Nepal
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/swarup-lamichhane-25534b21a/) or by [email](mailto:lswarup.prog@gmail.com)
@@ -41,7 +39,7 @@ I'm a **full-stack software engineer** with 3 years of experience shipping produ
 
 **Languages & Frontend**
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,redux,tailwind,vite" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=ts,py,react,redux,tailwind,vite,next" alt="Frontend" />
 
 **Backend & APIs**
 
@@ -54,7 +52,7 @@ I'm a **full-stack software engineer** with 3 years of experience shipping produ
 
 **Databases & Caching**
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=supabase,mongodb,postgres,redis" alt="Databases" />
 
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
@@ -69,7 +67,7 @@ I'm a **full-stack software engineer** with 3 years of experience shipping produ
 
 **Cloud, DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,postman,figma" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,vscode,postman,figma" alt="Tools" />
 
 </div>
 
